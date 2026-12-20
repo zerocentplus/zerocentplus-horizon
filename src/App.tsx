@@ -463,6 +463,88 @@ export default function App() {
             </div>
           </section>
         )}
+                {/* PARTNER EXCHANGES, TOOLS & CREATOR IP HUB */}
+        <footer
+          style={{
+            marginTop: "28px",
+            background: "rgba(255, 255, 255, 0.92)",
+            border: "1px solid #BAE6FD",
+            borderRadius: "20px",
+            padding: "24px 28px",
+            boxShadow: "0 10px 30px rgba(14, 165, 233, 0.08)",
+          }}
+        >
+          <div style={{ fontSize: "12px", fontFamily: "monospace", color: "#0284C7", fontWeight: 800, marginBottom: "8px" }}>
+            ZEROCENTPLUS ECOSYSTEM &amp; PARTNER REBATES
+          </div>
+          <h3 style={{ margin: "0 0 10px 0", fontSize: "19px", color: "#0F172A" }}>
+            Verified Trading Rails, Live Tools &amp; IP Showcase
+          </h3>
+          <p style={{ margin: "0 0 16px 0", fontSize: "13px", color: "#475569", lineHeight: 1.5 }}>
+            Claim lifetime fee discounts on Tier-1 exchanges, explore our live utilities, or submit your software/research for SHA-256 timestamped showcase.
+          </p>
+
+          <div style={{ display: "flex", gap: "10px", flexWrap: "wrap", marginBottom: "14px" }}>
+            <a
+              href="https://binance.com"
+              target="_blank"
+              rel="noreferrer"
+              style={{ background: "#F59E0B", color: "#0F172A", textDecoration: "none", padding: "10px 16px", borderRadius: "10px", fontWeight: 800, fontSize: "13px" }}
+            >
+              Binance 20% Fee Rebate (Code: 1035190793)
+            </a>
+            <a
+              href="https://bybit.com"
+              target="_blank"
+              rel="noreferrer"
+              style={{ background: "#0F172A", color: "#FFFFFF", textDecoration: "none", padding: "10px 16px", borderRadius: "10px", fontWeight: 800, fontSize: "13px" }}
+            >
+              Bybit $30k Rewards (Code: 167656)
+            </a>
+            <a
+              href="https://okx.com"
+              target="_blank"
+              rel="noreferrer"
+              style={{ background: "#0284C7", color: "#FFFFFF", textDecoration: "none", padding: "10px 16px", borderRadius: "10px", fontWeight: 800, fontSize: "13px" }}
+            >
+              OKX Mystery Box (Code: HGME4SXC)
+            </a>
+          </div>
+
+          <div style={{ display: "flex", gap: "10px", flexWrap: "wrap" }}>
+            <a
+              href="https://vercel.app"
+              target="_blank"
+              rel="noreferrer"
+              style={{ background: "#F0F9FF", color: "#0369A1", border: "1px solid #BAE6FD", textDecoration: "none", padding: "8px 14px", borderRadius: "10px", fontWeight: 700, fontSize: "12px" }}
+            >
+              Smart Deal &amp; Arcade Hub
+            </a>
+            <a
+              href="https://vercel.app"
+              target="_blank"
+              rel="noreferrer"
+              style={{ background: "#ECFDF5", color: "#047857", border: "1px solid #A7F3D0", textDecoration: "none", padding: "8px 14px", borderRadius: "10px", fontWeight: 700, fontSize: "12px" }}
+            >
+              Solana Fountain (SOL Rent Reclaimer)
+            </a>
+            <a
+              href="https://payhip.com"
+              target="_blank"
+              rel="noreferrer"
+              style={{ background: "#F5F3FF", color: "#6D28D9", border: "1px solid #DDD6FE", textDecoration: "none", padding: "8px 14px", borderRadius: "10px", fontWeight: 700, fontSize: "12px" }}
+            >
+              Python Exchange Risk Guard Bot ($35)
+            </a>
+            <a
+              href="mailto:dkirva@https://gmail.com"
+              style={{ background: "#FFFBEB", color: "#B45309", border: "1px solid #FDE68A", textDecoration: "none", padding: "8px 14px", borderRadius: "10px", fontWeight: 700, fontSize: "12px" }}
+            >
+              Submit IP / Request Custom Audit
+            </a>
+          </div>
+        </footer>
+
       </div>
     </div>
   );
